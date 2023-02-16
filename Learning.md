@@ -23,7 +23,7 @@ Algorithms
 - [x] Common Algorithms (See https://github.com/schallis/Algorithms-and-Data-Structures from 2023)
 
 Systems design (Primer: https://github.com/kvasukib/system-design-primer#system-design-topics-start-here)
-- [ ] high volume systems (Use Jmeter or… cheaper serverless artillery to generate 100qpsp)
+- [ ] High volume systems (Use Jmeter or… cheaper serverless artillery to generate 100qpsp)
 
 APIs
 - [ ] gRPC / ProtoBuf (Started reading 2023)
