@@ -1,8 +1,8 @@
 # Learning
 
 ## Method of learning
-https://learnxinyminutes.com/
-http://www.catb.org/~esr/faqs/hacker-howto.html
+- https://learnxinyminutes.com/
+- http://www.catb.org/~esr/faqs/hacker-howto.html
 
 ## Ideas
 - Security
