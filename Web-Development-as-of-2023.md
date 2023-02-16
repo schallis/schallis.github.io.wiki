@@ -9,12 +9,12 @@ Progressive Web apps[^1] were first introduced in 2007 with the introduction of 
 Responsive web design and Single Page Apps dominated on the web for the next decade and various technologies existed for the creation of Universal apps with a single codebase across many platforms such as React Native and Electron. Browsers continued to evolve in capabilities including Service Workers, Offline, Notifications and Web Sockets among many others.
 
 PWA was revisited in 2015 by Google who observed a pattern of websites providing a better user experience. PWA's currently share the following key features:
-- capability of offline work (Service workers allow the app to store things offline and flexibly manage network requests to retrieve them from the local cache)
-- discoverability and easy installation (Happens automatically on first visit)
-- usage of phone features (Camera, GPS, Fingerprint sensors etc.)
-- automatic updates ()
-- safety (HTTPS used by default)
-- app-like feeling
+- Capability of offline work (Service workers allow the app to store things offline and flexibly manage network requests to retrieve them from the local cache)
+- Discoverability and easy installation (Happens automatically on first visit)
+- Usage of phone features (Camera, GPS, Fingerprint sensors etc.)
+- Automatic updates
+- Safety (HTTPS used by default)
+- App-like feeling
 
 
 
