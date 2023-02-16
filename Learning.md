@@ -1,6 +1,7 @@
 # Learning
 
 ## Method of learning
+- https://www.thoughtworks.com/en-us/radar
 - https://learnxinyminutes.com/
 - http://www.catb.org/~esr/faqs/hacker-howto.html
 
